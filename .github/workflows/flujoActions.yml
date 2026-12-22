@@ -2,7 +2,7 @@ name: Workflow to EC Jose
 
 on:
   push: 
-    branches: ["main"]
+    branches: [ "main" ]
 
 jobs:
   deploy:
